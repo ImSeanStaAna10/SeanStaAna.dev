@@ -1,4 +1,5 @@
-import ATMS from "../assets/ATMS.png";
+import Cubby from "../assets/CubbyPreview.png";
+import ATMS from "../assets/SVNHS-ATMS-PREVIEW.png";
 
 export interface Project {
   slug: string;
@@ -135,6 +136,89 @@ export const projectsData: Project[] = [
       "Further improve face recognition accuracy, processing efficiency, and liveness detection reliability.",
       "Enhance accessibility features and voice-assisted interactions.",
       "Expand analytics and reporting capabilities for more comprehensive student attendance insights.",
+    ],
+  },
+
+  {
+    slug: "cubby-personal-digital-cabinet",
+    title: "Cubby — Personal Digital Cabinet",
+
+    shortDescription:
+      "A cabinet-inspired full-stack content organizer for saving, managing, and organizing links, notes, images, and screenshots, with an upcoming AI-powered image analysis service.",
+
+    previewImage: Cubby,
+
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "TanStack Query",
+      "Axios",
+      "Node.js",
+      "Express",
+      "Prisma",
+      "PostgreSQL",
+      "Supabase",
+      "Vitest",
+      "Python",
+      "FastAPI",
+      "Docker",
+      "Render",
+    ],
+
+    category: "Full Stack",
+    featured: true,
+    projectStage: "In Development",
+
+    githubUrl: "https://github.com/ImSeanStaAna10/Cubby",
+
+    liveUrl: "https://cubby-my-personal-cabinet.onrender.com",
+
+    overview:
+      "Developed a cabinet-inspired full-stack content organizer designed to provide a personal space for saving and managing digital content. Users can create customizable cabinets and shelves to organize links, notes, images, and screenshots into structured collections. The frontend uses React, TypeScript, and TanStack Query for server-state management, with Axios handling API communication. The backend is built with Node.js and Express, using Prisma ORM and PostgreSQL hosted on Supabase. Supabase Storage handles media files separately from relational database records. A dedicated Python and FastAPI service is also in development to introduce AI-powered image and screenshot analysis.",
+
+    problem:
+      "Digital content is often scattered across browser tabs, bookmarks, folders, and different applications, making it difficult to organize and retrieve information. Managing different content types in separate platforms also creates unnecessary friction when revisiting saved resources. The project addresses these challenges through a centralized, cabinet-inspired organization system while exploring the architectural requirements of relational data management, external media storage, server-state caching, and future AI service integration.",
+
+    goals: [
+      "Create an intuitive cabinet-style interface with dedicated compartments for organizing links, notes, images, and screenshots.",
+      "Practice relational database modeling and ERD design using PostgreSQL, Prisma ORM, and database migrations.",
+      "Separate binary media storage from relational data using Supabase Storage and PostgreSQL metadata references.",
+      "Implement efficient server-state management and caching using TanStack Query with Axios.",
+      "Establish automated API quality checks and testing workflows using Vitest and GitHub Actions.",
+      "Prepare a modular backend architecture for future integration with a Python and FastAPI AI service.",
+    ],
+
+    keyFeatures: [
+      "Cabinet-inspired content organization with customizable cabinets and shelves.",
+      "Centralized organization of links, notes, images, and screenshots.",
+      "React, TypeScript, Vite, and Tailwind CSS frontend.",
+      "TanStack Query integration for asynchronous server-state management and caching.",
+      "Node.js and Express REST API with TypeScript.",
+      "PostgreSQL relational database managed through Prisma ORM and Supabase.",
+      "Supabase Authentication and Storage integration.",
+      "Separate media file storage and relational metadata management.",
+      "Vitest automated testing and GitHub Actions CI workflows.",
+      "Docker-based API containerization and Render deployment workflow.",
+      "In-development Python and FastAPI service for AI-powered image and screenshot analysis.",
+    ],
+
+    architecture:
+      "Structured around a modular full-stack architecture documented in ADR-001. The frontend uses React, TypeScript, Vite, and Tailwind CSS, with TanStack Query managing server state and Axios handling HTTP requests. The main backend runs on Node.js, Express, and TypeScript, using Prisma ORM to manage relational data in PostgreSQL hosted on Supabase. Supabase also provides authentication and object storage, keeping uploaded media files separate from structured database records. A dedicated Python and FastAPI service is being developed for future AI-powered image and screenshot analysis, maintaining a separate service boundary from the core backend. Docker supports containerization, while GitHub Actions and Render support automated quality checks and deployment workflows.",
+
+    challenges:
+      "Designing normalized relational database schemas and managing Prisma migrations while keeping binary media files outside the database. Additional challenges included separating frontend server state from local UI state, maintaining predictable data fetching and caching behavior, coordinating monorepo paths and Docker build contexts, and configuring automated CI checks and Render deployments. The project also required careful planning of service boundaries, communication, and error handling ahead of integrating the Python-based AI image analysis service.",
+
+    solutions:
+      "Implemented PostgreSQL with Prisma ORM for relational data management and Supabase Storage for media files, storing file references and metadata in the database. Integrated TanStack Query and Axios to separate server-state management from frontend presentation and local interaction state. Configured GitHub Actions workflows with an ephemeral PostgreSQL test service to support automated backend validation and testing. Aligned monorepo configurations, Docker build contexts, and deployment workflows to support Render deployments. Established a dedicated Python and FastAPI service boundary to keep future AI image-processing responsibilities independent of the core backend.",
+
+    futureImprovements: [
+      "Complete the Python and FastAPI integration for AI-powered image and screenshot analysis.",
+      "Implement automated image tagging, content extraction, and intelligent search.",
+      "Improve filtering, sorting, and content discovery across cabinets and shelves.",
+      "Strengthen service-to-service communication, error handling, and deployment resilience.",
+      "Expand automated test coverage and improve production readiness.",
     ],
   },
 ];
