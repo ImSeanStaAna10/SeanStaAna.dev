@@ -1,5 +1,5 @@
 import Cubby from "../assets/CubbyPreview.png";
-import ATMSPREVIEW from "../assets/SVNHS-ATMS-PREVIEW.png";
+import SVNHS from "../assets/SVNHS-ATMS.png";
 
 export interface Project {
   slug: string;
@@ -38,7 +38,7 @@ export const projectsData: Project[] = [
     shortDescription:
       "A multi-role, session-based attendance management platform featuring optimized face recognition, liveness detection, anti-spoofing validation, and student attendance monitoring.",
 
-    previewImage: ATMSPREVIEW,
+    previewImage: SVNHS,
 
     technologies: [
       "Java",
