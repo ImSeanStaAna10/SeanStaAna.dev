@@ -1,4 +1,3 @@
-import { AnimatedIcon } from '../AnimatedIcon';
 import {
   BriefcaseBusiness,
   ChevronRight,
@@ -15,8 +14,9 @@ import {
 import React, { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import logo from "../../assets/Logo.png";
-import cvPdf from "../../assets/SeanChandrickStaAna_CVdocx.pdf";
+import cvPdf from "../../assets/SeanChandrickStaAna_CV_ATS.pdf";
 import { useTheme } from "../../hooks/useTheme";
+import { AnimatedIcon } from "../AnimatedIcon";
 
 const links = [
   { name: "Work", id: "projects", icon: FolderGit2 },
@@ -119,11 +119,7 @@ export const Navbar: React.FC = () => {
           className="brand studio-brand"
           aria-label="Sean Sta Ana home"
         >
-          <img
-            src={logo}
-            alt=""
-            className="brand-logo"
-          />
+          <img src={logo} alt="" className="brand-logo" />
 
           <span className="brand-wordmark">
             seansaints
@@ -170,7 +166,6 @@ export const Navbar: React.FC = () => {
             rel="noopener noreferrer"
           >
             <AnimatedIcon icon={FileText} size={20} /> Resume{" "}
-
           </a>
           <button
             ref={toggleRef}
@@ -246,7 +241,6 @@ export const Navbar: React.FC = () => {
               onClick={() => setOpen(false)}
             >
               <FileText size={22} aria-hidden="true" /> View resume{" "}
-
             </a>
             <button
               className="drawer-theme"
