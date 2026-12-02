@@ -1,5 +1,6 @@
 import Cubby from "../assets/CubbyPreview.png";
 import SVNHS from "../assets/SVNHS-ATMS.png";
+import XChango from "../assets/XChango-preview.png";
 
 export interface Project {
   slug: string;
@@ -31,6 +32,7 @@ export interface Project {
 }
 
 export const projectsData: Project[] = [
+  // ATMS Project
   {
     slug: "automated-attendance-management-system",
     title:
@@ -139,6 +141,7 @@ export const projectsData: Project[] = [
     ],
   },
 
+  // Cubby Project
   {
     slug: "cubby-personal-digital-cabinet",
     title: "Cubby — Personal Digital Cabinet",
@@ -219,6 +222,87 @@ export const projectsData: Project[] = [
       "Improve filtering, sorting, and content discovery across cabinets and shelves.",
       "Strengthen service-to-service communication, error handling, and deployment resilience.",
       "Expand automated test coverage and improve production readiness.",
+    ],
+  },
+
+  // Xchango - Thesis
+  // XChango Project
+  {
+    slug: "xchango-barter-trading-platform",
+    title: "XChango — Barter-Based Trading Platform",
+
+    shortDescription:
+      "A thesis project: a barter-based mobile trading platform for pre-loved and second-hand items, with user verification, real-time chat, trade tracking, ML-powered categorization and OCR, and meet-up or user-arranged shipping options. Developed by Sean Chandrick Sta Ana (Backend/ML Developer), Christian Mark Sison (UI/UX & Frontend Developer), Shane Khirzten Agor (UI/UX & Project Manager), and Andrei Custodio (Development & Documentation Support).",
+
+    previewImage: XChango,
+
+    technologies: [
+      "React Native",
+      "Expo",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Python",
+      "FastAPI",
+      "Google SSO",
+      "Figma",
+    ],
+
+    category: "Full Stack",
+    featured: true,
+    projectStage: "Completed",
+
+    githubUrl: "https://github.com/SHANIHEY/Xchango_app.git", // TODO: add repo link
+
+    liveUrl: "", // TODO: add link if there is one
+
+    overview:
+      'Developed XChango as a thesis project titled "XChango: Design and Implementation of a Barter-Based Trading Platform for Pre-loved and Second-hand Items." It is a mobile trading platform where users exchange goods item-for-item instead of paying for them. Users can post items, browse listings by category, send trade requests, negotiate through real-time chat, and complete trades through either an in-person meet-up or shipping arranged by the traders themselves. Trust is built into the platform through user verification, trade tracking, and a community-based rating system. The mobile app is built with React Native and Expo, the interface was designed in Figma, and the backend runs on Node.js and Express.js in JavaScript. Contributed as the Backend Developer and ML Developer of the research team.',
+
+    problem:
+      "Digital commerce has made trading convenient, but it has also brought scams, a lack of trust, and limited support for bartering. Most platforms focus only on money-based transactions, leaving no secure system for item-for-item exchanges, and people are often hesitant to use them in local contexts where trust-based relationships matter. XChango addresses this gap with a safe, community-centered platform that revives the spirit of community bartering in a digital setting while promoting sustainability, cost savings, and trust.",
+
+    goals: [
+      "Design a user-friendly application where anyone with an internet connection can post items for trade, view listings, and connect with others in their community.",
+      "Develop an item-for-item trade feature that lets users exchange goods directly without monetary transactions.",
+      "Integrate two exchange methods: in-person meet-ups for direct handovers, and shipping handled by the traders through their preferred courier or delivery service.",
+      "Develop a community-based local verification mechanism that lets users verify the authenticity of profiles.",
+      "Collect data on user satisfaction, transactions, and verification feedback during platform testing to improve trust, usability, and security.",
+      "Evaluate the system's effectiveness and user experience through a pilot implementation with structured feedback collection and analysis.",
+    ],
+
+    keyFeatures: [
+      "Item listings with category browsing, search, and favorites.",
+      "Item-for-item trade requests and offers that can be accepted, rejected, or cancelled with a reason.",
+      "Real-time messaging for trade negotiations, plus a customer service chat with the XChango team.",
+      "Two exchange options: in-person meet-ups with map-based meet-up details, and user-arranged shipping through a preferred courier.",
+      "Trade tracking for both exchange flows, from preparing to completed.",
+      "Sign-up and login with email and password or Google SSO.",
+      "User verification with in-app notifications for submission and approval status.",
+      "Community-based rating system and a Top Traders leaderboard.",
+      "Support for item-for-item trades and donations of second-hand items.",
+      "Trade notifications and an option to report items.",
+      "React Native and Expo mobile app with the UI/UX designed in Figma.",
+      "Node.js and Express.js backend written in JavaScript, with a PostgreSQL database.",
+      "Machine learning features for automatic categorization, classification, and OCR, built with Python and FastAPI.",
+    ],
+
+    architecture:
+      "Structured as a client-server architecture. The mobile client is built with React Native and Expo, and the interface was designed and prototyped in Figma before implementation. The backend runs on Node.js and Express.js in JavaScript, uses PostgreSQL as its database, and supports the platform's core trading workflows, including authentication with Google SSO, trade requests, messaging, verification, notifications, and trade tracking for both meet-up and shipping exchanges. The machine learning features, covering automatic categorization, classification, and OCR, are built with Python and FastAPI.",
+
+    challenges:
+      "Building trust into a platform with no payment layer, where scams and unreliable traders are the main risk. The system also had to support two different exchange flows, meet-ups and user-arranged shipping, each with its own tracking stages, while keeping requests, negotiation, and status updates consistent for both traders. Community-based verification depends on active user participation, which may be limited at launch, and logistics such as shipping costs and dispute resolution rely on user cooperation and external arrangements.",
+
+    solutions:
+      "Introduced user verification and a community-based rating system to give traders a way to judge each other's credibility. Modeled trades as tracked workflows with separate meet-up and shipping stages so both parties can follow progress from request to completion. Added real-time messaging so traders can negotiate and agree on terms before exchanging items. Kept the scope to basic item-for-item trades and donations, with logistics handled by the traders, which keeps the platform flexible while the pilot evaluates usability, trust, and security.",
+
+    futureImprovements: [
+      "Support complex trades such as multi-party and multi-item exchanges.",
+      "Grow participation in community-based verification beyond launch.",
+      "Add platform-level support for shipping logistics and dispute resolution.",
+      "Improve accessibility for users with limited internet access or digital literacy.",
+      "Refine the platform based on pilot feedback and evaluation results.",
     ],
   },
 ];
