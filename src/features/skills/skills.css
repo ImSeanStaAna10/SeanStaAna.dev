@@ -14,9 +14,11 @@
 .toolkit-item { display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 68px; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--page); transition: border-color .2s, background-color .2s; }
 .toolkit-logo { display: grid; place-items: center; flex-shrink: 0; width: 46px; height: 46px; border-radius: 10px; background: #ffffff; border: 1px solid #e2e9e5; color: #18392a; transition: transform .25s ease; }
 .toolkit-logo .toolkit-brand-mark { display: block; width: 34px; height: 34px; max-width: 100%; object-fit: contain; }
-.toolkit-concept { background: var(--accent-soft); border-color: var(--panel-border); color: var(--accent-text); }
-.toolkit-initials { font-family: var(--font-heading); font-size: .875rem; font-weight: 800; }
 .toolkit-name { min-width: 0; font-size: .875rem; font-weight: 500; line-height: 1.45; overflow-wrap: anywhere; }
+.toolkit-practices { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .875rem; }
+.toolkit-practices > span { color: var(--muted); flex-shrink: 0; }
+.toolkit-practices ul { display: flex; flex-wrap: wrap; gap: 7px 10px; padding: 0; margin: 0; list-style: none; min-width: 0; }
+.toolkit-practices li { padding: 2px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-text); overflow-wrap: anywhere; }
 .toolkit-expand-row { display: flex; justify-content: center; padding-top: 20px; }
 .toolkit-expand { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--accent-text); font-size: .875rem; font-weight: 600; }
 .toolkit-expand:hover { background: var(--accent-soft); border-color: var(--panel-border); }
