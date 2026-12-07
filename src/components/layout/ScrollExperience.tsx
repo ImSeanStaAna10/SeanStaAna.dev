@@ -9,6 +9,7 @@ const revealSelector = [
   '.about-grid > div',
   '.journey-details',
   '.skills-legend',
+  '.toolkit-board',
   '.skill-group',
   '.experience-intro',
   '.experience-item',
