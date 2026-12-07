@@ -20,6 +20,8 @@ describe("PortfolioV2 Data Integrity Tests", () => {
 
   it("should have skill categories defined", () => {
     expect(skillsData.length).toBe(8);
+    expect(skillsData.map(category => category.title)).toContain('Version Control & Collaboration');
+    expect(skillsData.map(category => category.title)).not.toContain('Tools & Software Engineering Practices');
 
     skillsData.forEach((cat) => {
       expect(cat.title).toBeDefined();
@@ -28,9 +30,9 @@ describe("PortfolioV2 Data Integrity Tests", () => {
 
       cat.skills.forEach((skill) => {
         expect(skill.name).toBeDefined();
-        expect(["Familiar", "Intermediate", "Proficient"]).toContain(
-          skill.proficiency,
-        );
+        if (skill.proficiency !== undefined) {
+          expect(["Familiar", "Intermediate", "Proficient"]).toContain(skill.proficiency);
+        }
       });
     });
   });

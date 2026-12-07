@@ -1,6 +1,6 @@
 export interface SkillItem {
   name: string;
-  proficiency: "Familiar" | "Intermediate" | "Proficient";
+  proficiency?: "Familiar" | "Intermediate" | "Proficient";
 }
 
 export interface SkillCategory {
@@ -39,12 +39,14 @@ export const skillsData: SkillCategory[] = [
   {
     title: "Frontend Development",
     description:
-      "Developing responsive user interfaces and integrating frontend applications with backend services.",
+      "Designing and developing responsive user interfaces and integrating frontend applications with backend services.",
     skills: [
       { name: "React", proficiency: "Intermediate" },
+      { name: "Javascript", proficiency: "Proficient" },
       { name: "TypeScript", proficiency: "Proficient" },
       { name: "HTML5", proficiency: "Intermediate" },
       { name: "CSS3", proficiency: "Intermediate" },
+      { name: "Figma", proficiency: "Intermediate" },
     ],
   },
   {
@@ -53,12 +55,22 @@ export const skillsData: SkillCategory[] = [
       "Working with relational databases and backend data management platforms.",
     skills: [
       { name: "PostgreSQL", proficiency: "Intermediate" },
+      { name: "MySQL" },
+      { name: "Microsoft SQL Server" },
       { name: "Supabase", proficiency: "Intermediate" },
       { name: "SQL", proficiency: "Intermediate" },
       { name: "phpMyAdmin", proficiency: "Familiar" },
     ],
   },
 
+  {
+    title: "Version Control & Collaboration",
+    description: "Tracking changes, managing repositories, and collaborating on code.",
+    skills: [
+      { name: "Git" },
+      { name: "GitHub" },
+    ],
+  },
   {
     title: "DevOps & Cloud Technologies",
     description:
@@ -93,16 +105,6 @@ export const skillsData: SkillCategory[] = [
       { name: "OpenAI Codex", proficiency: "Intermediate" },
       { name: "OmniRoute", proficiency: "Intermediate" },
       { name: "Model Context Protocol (MCP)", proficiency: "Intermediate" },
-    ],
-  },
-  {
-    title: "Tools & Software Engineering Practices",
-    description:
-      "Applying software engineering principles, architectural patterns, and modern development tools.",
-    skills: [
-      { name: "Object-Oriented Programming", proficiency: "Proficient" },
-      { name: "Clean Architecture", proficiency: "Intermediate" },
-      { name: "Figma", proficiency: "Intermediate" },
     ],
   },
 ];

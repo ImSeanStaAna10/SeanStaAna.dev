@@ -1,6 +1,7 @@
 export interface ToolVisual {
   logo?: string;
   label?: string;
+  kind?: 'practice';
 }
 
 // Local brand assets retain their original artwork. See src/assets/stack/ATTRIBUTION.md.
@@ -28,21 +29,25 @@ export const toolVisuals: Record<string, ToolVisual> = {
   Java: { logo: 'java' },
   Python: { logo: 'python' },
   TypeScript: { logo: 'typescript' },
-  SQL: {},
+  SQL: { kind: 'practice' },
   'ASP.NET Core': { logo: 'dotnet' },
   'Spring Boot': { logo: 'spring' },
   'Node.js': { logo: 'nodejs' },
   'Express.js': { logo: 'express' },
   FastAPI: { logo: 'fastapi' },
-  'RESTful APIs': { label: 'REST APIs' },
+  'RESTful APIs': { label: 'REST APIs', kind: 'practice' },
   React: { logo: 'react' },
   HTML5: { logo: 'html5' },
   CSS3: { logo: 'css3' },
   PostgreSQL: { logo: 'postgresql' },
+  MySQL: { logo: 'mysql' },
+  'Microsoft SQL Server': { logo: 'mssql', label: 'SQL Server' },
   Supabase: { logo: 'supabase' },
   phpMyAdmin: { logo: 'phpmyadmin' },
   Docker: { logo: 'docker' },
-  'CI/CD': {},
+  'CI/CD': { kind: 'practice' },
+  Git: { logo: 'git' },
+  GitHub: { logo: 'github' },
   'GitHub Actions': { logo: 'github-actions' },
   'GitHub Container Registry': { logo: 'github', label: 'GitHub Registry' },
   'Bash Scripting': { logo: 'bash', label: 'Bash' },
@@ -56,8 +61,6 @@ export const toolVisuals: Record<string, ToolVisual> = {
   'OpenAI Codex': { logo: 'codex', label: 'Codex' },
   OmniRoute: { logo: 'omniroute' },
   'Model Context Protocol (MCP)': { logo: 'mcp', label: 'MCP' },
-  'Object-Oriented Programming': { label: 'OOP' },
-  'Clean Architecture': {},
   Figma: { logo: 'figma' },
 };
 
@@ -66,8 +69,8 @@ export const skillCategoryLabels: Record<string, string> = {
   'Backend Development': 'Backend',
   'Frontend Development': 'Frontend',
   'Database & Data Management': 'Databases',
+  'Version Control & Collaboration': 'Version control',
   'DevOps & Cloud Technologies': 'DevOps',
   'Testing & API Tools': 'Testing',
   'AI-Assisted & Agentic Development Tools': 'AI tools',
-  'Tools & Software Engineering Practices': 'Practices',
 };
